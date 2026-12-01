@@ -1,27 +1,6 @@
 {
   "sent": [
     {
-      "link": "https://cointelegraph.com/news/luxor-ceo-warns-of-ai-dark-forest-after-bitcoin-miner-hijack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-11-16",
-      "title": "Luxor CEO warns of AI \u2018dark forest\u2019 following Bitcoin miner hijack",
-      "source": "Cointelegraph",
-      "score": 3
-    },
-    {
-      "link": "https://www.reddit.com/r/CryptoCurrency/comments/1xx2lsc/the_only_real_fundamental_bitcoin_indicator_i/",
-      "date": "2026-11-16",
-      "title": "The Only Real \"Fundamental\" Bitcoin Indicator I Know Of Says It May Be Time To Buy.",
-      "source": "r/CryptoCurrency",
-      "score": 3
-    },
-    {
-      "link": "https://beincrypto.com/caterpillar-stock-falls-despite-record-orders/",
-      "date": "2026-11-16",
-      "title": "A Key Power Supplier to AI Data Centres Has Record Orders. Its Stock Is Down 44%",
-      "source": "BeInCrypto",
-      "score": 2
-    },
-    {
       "link": "https://www.youtube.com/watch?v=jeKD85EPlAc",
       "date": "2026-11-17",
       "title": "Where Did Binance's Stolen $6 Billion Go?",
@@ -803,6 +782,90 @@
       "date": "2026-11-30",
       "title": "Leopold Aschenbrenner Predicts $1 Trillion AI Revenue by 2027 After His Fund Lost 65%",
       "source": "BeInCrypto",
+      "score": 2
+    },
+    {
+      "link": "https://www.youtube.com/watch?v=kR2jJSWjPa0",
+      "date": "2026-12-01",
+      "title": "The Trump Family's Crypto Empire Is COLLAPSING",
+      "source": "Coin Bureau",
+      "score": 6
+    },
+    {
+      "link": "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked",
+      "date": "2026-12-01",
+      "title": "Tom Lee\u2019s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
+      "source": "Decrypt",
+      "score": 5
+    },
+    {
+      "link": "https://www.youtube.com/shorts/nAwICivY2OE",
+      "date": "2026-12-01",
+      "title": "One Guessed Password Exposed 190K Crypto Users",
+      "source": "Coin Bureau",
+      "score": 5
+    },
+    {
+      "link": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-01",
+      "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
+      "source": "Cointelegraph",
+      "score": 4
+    },
+    {
+      "link": "https://beincrypto.com/dwf-labs-ai-agents-overhyped-2027/",
+      "date": "2026-12-01",
+      "title": "6 Crypto Sectors DWF Labs Expects to Grow in 2027, and the Hot One It Calls Overhyped",
+      "source": "BeInCrypto",
+      "score": 4
+    },
+    {
+      "link": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
+      "date": "2026-12-01",
+      "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
+      "source": "CoinDesk",
+      "score": 3
+    },
+    {
+      "link": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-01",
+      "title": "What if AI breaks Bitcoin\u2019s SHA-256? Satoshi had a plan",
+      "source": "Cointelegraph",
+      "score": 3
+    },
+    {
+      "link": "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135",
+      "date": "2026-12-01",
+      "title": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000",
+      "source": "The Block",
+      "score": 3
+    },
+    {
+      "link": "https://beincrypto.com/bitrue-lists-extended-xten-on-spot-market/",
+      "date": "2026-12-01",
+      "title": "Bitrue Lists Extended (XTEN) on Spot Market Alongside Bitrue AI Automated Trading",
+      "source": "BeInCrypto",
+      "score": 3
+    },
+    {
+      "link": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
+      "date": "2026-12-01",
+      "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
+      "source": "CoinDesk",
+      "score": 2
+    },
+    {
+      "link": "https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory",
+      "date": "2026-12-01",
+      "title": "Anthropic\u2019s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
+      "source": "Decrypt",
+      "score": 2
+    },
+    {
+      "link": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining",
+      "date": "2026-12-01",
+      "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
+      "source": "Decrypt",
       "score": 2
     }
   ]
