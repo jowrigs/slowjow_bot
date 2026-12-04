@@ -1,153 +1,6 @@
 {
   "sent": [
     {
-      "link": "https://www.youtube.com/watch?v=9k47sQ0CT18",
-      "date": "2026-11-18",
-      "title": "How Wall Street Is Choosing Crypto's WINNERS",
-      "source": "Coin Bureau",
-      "score": 7
-    },
-    {
-      "link": "https://decrypt.co/383417/the-biggest-opportunity-in-crypto-is-already-underway-solana-bets-big-on-ai-agents",
-      "date": "2026-11-18",
-      "title": "'The Biggest Opportunity in Crypto Is Already Underway': Solana Bets Big on AI Agents",
-      "source": "Decrypt",
-      "score": 5
-    },
-    {
-      "link": "https://beincrypto.com/ai-agent-drain-crypto-wallet-rules/",
-      "date": "2026-11-18",
-      "title": "Can an AI Agent Drain Your Crypto Wallet? 5 Rules to Keep Your Funds Safe",
-      "source": "BeInCrypto",
-      "score": 4
-    },
-    {
-      "link": "https://cointelegraph.com/magazine/bitcoin-to-1m-by-2030-almost-certainly-not-says-dragonflys-qureshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-11-18",
-      "title": "Bitcoin to $1M by 2030? \u2018Almost certainly not,\u2019 says Dragonfly\u2019s Qureshi",
-      "source": "Cointelegraph",
-      "score": 3
-    },
-    {
-      "link": "https://cointelegraph.com/news/google-ai-agents-automated-cyberattacks-software-flaws?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-11-18",
-      "title": "Google says hackers use AI agents to find and exploit software flaws",
-      "source": "Cointelegraph",
-      "score": 3
-    },
-    {
-      "link": "https://beincrypto.com/peter-schiff-ai-subprime-financial-crisis/",
-      "date": "2026-11-18",
-      "title": "Peter Schiff Has a New Candidate for the Next Financial Crisis. It\u2019s Not Bitcoin",
-      "source": "BeInCrypto",
-      "score": 3
-    },
-    {
-      "link": "https://www.theblock.co/news/markets/2026-11-17-bitwise-zday-ai-cyber-defense-etf-442062",
-      "date": "2026-11-18",
-      "title": "Bitwise launches ZDAY, its first non-crypto ETF, to bet on AI cyber defense",
-      "source": "The Block",
-      "score": 2
-    },
-    {
-      "link": "https://www.theblock.co/news/markets/2026-11-17-bernstein-sees-upside-for-bitcoin-miners-riot-and-terawulf-citing-discounts-to-implied-ai-data-center-values-442125",
-      "date": "2026-11-18",
-      "title": "Bernstein sees upside for bitcoin miners Riot and TeraWulf, citing discounts to implied AI data center values",
-      "source": "The Block",
-      "score": 2
-    },
-    {
-      "link": "https://beincrypto.com/spacex-stock-adds-54-billion-ai-space/",
-      "date": "2026-11-18",
-      "title": "SpaceX Stock Adds $54 Billion Amid Viral AI in Space Discussions",
-      "source": "BeInCrypto",
-      "score": 2
-    },
-    {
-      "link": "https://www.youtube.com/shorts/L_AUxnMLvrQ",
-      "date": "2026-11-19",
-      "title": "Jensen Huang Wants Back In. Why Is NVIDIA Saying No?",
-      "source": "Coin Bureau",
-      "score": 5
-    },
-    {
-      "link": "https://www.youtube.com/watch?v=zlfcCJ1GIzU",
-      "date": "2026-11-19",
-      "title": "Did Anthropic Cause Bitcoin's CRASH?",
-      "source": "Coin Bureau",
-      "score": 5
-    },
-    {
-      "link": "https://www.coindesk.com/business/2026/11/18/hyundai-tests-ai-agent-commerce-on-jpmorgan-s-kinexys-blockchain",
-      "date": "2026-11-19",
-      "title": "Hyundai tests AI agent commerce on JPMorgan\u2019s Kinexys blockchain",
-      "source": "CoinDesk",
-      "score": 3
-    },
-    {
-      "link": "https://decrypt.co/383551/bitcoin-tanks-ahead-anthropics-ipo-should-we-really-blame-ai",
-      "date": "2026-11-19",
-      "title": "Bitcoin Tanks Ahead of Anthropic\u2019s IPO. Should We Really Blame AI?",
-      "source": "Decrypt",
-      "score": 3
-    },
-    {
-      "link": "https://beincrypto.com/coinshares-ceo-ai-bitcoin-slide/",
-      "date": "2026-11-19",
-      "title": "CoinShares CEO Blames AI for Bitcoin\u2019s Slide, but AI Stocks Are Falling Too",
-      "source": "BeInCrypto",
-      "score": 3
-    },
-    {
-      "link": "https://www.coindesk.com/markets/2026/11/19/bitcoin-miner-that-sold-its-last-btc-warns-it-may-run-short-of-cash-for-usd1-2-billion-ai-deal",
-      "date": "2026-11-19",
-      "title": "Bitcoin miner that sold its last BTC warns it may run short of cash for $1.2 billion AI deal",
-      "source": "CoinDesk",
-      "score": 2
-    },
-    {
-      "link": "https://www.coindesk.com/business/2026/11/18/hong-kong-wants-banks-to-use-ai-to-catch-crypto-crime-before-money-disappears",
-      "date": "2026-11-19",
-      "title": "Hong Kong wants banks to use AI to catch crypto crime before money disappears",
-      "source": "CoinDesk",
-      "score": 2
-    },
-    {
-      "link": "https://decrypt.co/383568/bitcoin-miners-selling-fund-ai-boom",
-      "date": "2026-11-19",
-      "title": "Bitcoin Miners Are Selling Their Stacks to Fund the AI Boom",
-      "source": "Decrypt",
-      "score": 2
-    },
-    {
-      "link": "https://decrypt.co/383526/ai-will-make-the-next-12-months-a-slaughterhouse-for-crypto-security-anchorage-exec",
-      "date": "2026-11-19",
-      "title": "AI Will Make the Next 12 Months 'a Slaughterhouse' for Crypto Security: Anchorage Exec",
-      "source": "Decrypt",
-      "score": 2
-    },
-    {
-      "link": "https://cointelegraph.com/markets/bitcoin-retests-62k-nasdaq-futures-anthropic-debut?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-11-19",
-      "title": "Bitcoin retests $62K as Nasdaq futures rise ahead of Anthropic debut",
-      "source": "Cointelegraph",
-      "score": 2
-    },
-    {
-      "link": "https://cointelegraph.com/markets/mara-long-ridge-debt-offering-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-11-19",
-      "title": "MARA prices $185M debt offering after $1.1B Bitcoin sale",
-      "source": "Cointelegraph",
-      "score": 2
-    },
-    {
-      "link": "https://www.theblock.co/news/regulation/2026-11-18-hong-kong-agentic-ai-crypto-crime-442959",
-      "date": "2026-11-19",
-      "title": "Hong Kong central bank explores agentic AI to detect crypto-related financial crime",
-      "source": "The Block",
-      "score": 2
-    },
-    {
       "link": "https://www.youtube.com/shorts/Dwi_gVb94K8",
       "date": "2026-11-20",
       "title": "How Hackers Stole $6.3 BILLION Across 192 Cryptocurrencies!",
@@ -846,6 +699,90 @@
       "title": "Tesla Could Use Intel AI Chips for Its Self-Driving Cars and Robots",
       "source": "BeInCrypto",
       "score": 2
+    },
+    {
+      "link": "https://www.youtube.com/watch?v=kNdpVGxBgP4",
+      "date": "2026-12-04",
+      "title": "The Crash That Nearly BROKE Ethereum",
+      "source": "Coin Bureau",
+      "score": 7
+    },
+    {
+      "link": "https://www.youtube.com/shorts/-y_-j6sAwP4",
+      "date": "2026-12-04",
+      "title": "Trump's Crypto Empire Under Pressure",
+      "source": "Coin Bureau",
+      "score": 6
+    },
+    {
+      "link": "https://www.youtube.com/shorts/tUB568spsao",
+      "date": "2026-12-04",
+      "title": "Bitcoin is CRASHING!",
+      "source": "Coin Bureau",
+      "score": 5
+    },
+    {
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
+      "date": "2026-12-04",
+      "title": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
+      "source": "The Block",
+      "score": 4
+    },
+    {
+      "link": "https://beincrypto.com/will-ai-quantum-break-bitcoin-2027/",
+      "date": "2026-12-04",
+      "title": "Will AI and Quantum Break Bitcoin in 2027? What Experts are Saying",
+      "source": "BeInCrypto",
+      "score": 4
+    },
+    {
+      "link": "https://beincrypto.com/cryptocurrencies-safe-quantum-ai-breakthrough/",
+      "date": "2026-12-04",
+      "title": "Which Cryptocurrencies are Safe from the Quantum AI Breakthrough?",
+      "source": "BeInCrypto",
+      "score": 4
+    },
+    {
+      "link": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
+      "date": "2026-12-04",
+      "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
+      "source": "Decrypt",
+      "score": 3
+    },
+    {
+      "link": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
+      "date": "2026-12-04",
+      "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
+      "source": "Decrypt",
+      "score": 3
+    },
+    {
+      "link": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-04",
+      "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+      "source": "Cointelegraph",
+      "score": 3
+    },
+    {
+      "link": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
+      "date": "2026-12-04",
+      "title": "Bitcoin OG addresses wake up from decade-plus dormancy as analysts link activity to AI-quantum concerns",
+      "source": "The Block",
+      "score": 3
+    },
+    {
+      "link": "https://beincrypto.com/blockchain-life-2026-dubai-pavel-durov-telemarket/",
+      "date": "2026-12-04",
+      "title": "Blockchain Life 2026 Draws 12,416 Attendees to Dubai for 17th Edition",
+      "source": "BeInCrypto",
+      "score": 3
+    },
+    {
+      "link": "https://beincrypto.com/gcr-bitcoin-crash-ai-quantum-fears/",
+      "date": "2026-12-04",
+      "title": "Legendary Trader GCR Breaks Silence on Bitcoin After 2 Years",
+      "source": "BeInCrypto",
+      "score": 3
     }
   ]
 }
