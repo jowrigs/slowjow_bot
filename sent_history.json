@@ -1,62 +1,6 @@
 {
   "sent": [
     {
-      "link": "https://www.youtube.com/shorts/Dwi_gVb94K8",
-      "date": "2026-11-20",
-      "title": "How Hackers Stole $6.3 BILLION Across 192 Cryptocurrencies!",
-      "source": "Coin Bureau",
-      "score": 7
-    },
-    {
-      "link": "https://www.youtube.com/watch?v=38Cxn9WpttM",
-      "date": "2026-11-20",
-      "title": "How a 19 Year Old Built Ethereum",
-      "source": "Coin Bureau",
-      "score": 7
-    },
-    {
-      "link": "https://beincrypto.com/solana-2027-roadmap-sol-price-impact/",
-      "date": "2026-11-20",
-      "title": "Solana Announces 2027 Roadmap With On-Chain AI and Faster Blocks",
-      "source": "BeInCrypto",
-      "score": 3
-    },
-    {
-      "link": "https://cointelegraph.com/markets/bitcoin-price-ignores-anthropic-debut-ant-share-price-dips-below-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-11-20",
-      "title": "Bitcoin price ignores Anthropic debut as ANT share price dips below $100",
-      "source": "Cointelegraph",
-      "score": 2
-    },
-    {
-      "link": "https://beincrypto.com/dan-ives-anthropic-ipo-tech-selloff/",
-      "date": "2026-11-20",
-      "title": "Dan Ives Calls Tech Selloff a Panic Moment but Anthropic IPO Shows Proof of Demand",
-      "source": "BeInCrypto",
-      "score": 2
-    },
-    {
-      "link": "https://beincrypto.com/michael-burry-warned-nvidia-coreweave-nebius/",
-      "date": "2026-11-20",
-      "title": "Michael Burry Says He Warned on AI With NVIDIA and CoreWeave: Big Short D\u00e9j\u00e0 Vu?",
-      "source": "BeInCrypto",
-      "score": 2
-    },
-    {
-      "link": "https://beincrypto.com/nikkei-225-falls-anthropic-ipo-softbank/",
-      "date": "2026-11-20",
-      "title": "Nikkei Slides 4% as Anthropic's Debut Triggers AI Sell-Off in Tokyo",
-      "source": "BeInCrypto",
-      "score": 2
-    },
-    {
-      "link": "https://beincrypto.com/wall-street-fear-ai-global-inflation-imf/",
-      "date": "2026-11-20",
-      "title": "AI is Worsening Inflation and Making Things More Expensive, IMF Warns",
-      "source": "BeInCrypto",
-      "score": 2
-    },
-    {
       "link": "https://www.youtube.com/watch?v=w-JLU6Bictg",
       "date": "2026-11-21",
       "title": "Get Your Crypto Off Exchanges (Top 5 Wallets for 2027)",
@@ -783,6 +727,90 @@
       "title": "Legendary Trader GCR Breaks Silence on Bitcoin After 2 Years",
       "source": "BeInCrypto",
       "score": 3
+    },
+    {
+      "link": "https://www.youtube.com/shorts/qW-PicBnUs4",
+      "date": "2026-12-05",
+      "title": "Bitcoin Keeps CRASHING!",
+      "source": "Coin Bureau",
+      "score": 5
+    },
+    {
+      "link": "https://www.youtube.com/shorts/wzdtbnxg-zY",
+      "date": "2026-12-05",
+      "title": "Why is Bitcoin falling after Nvidia's China chip controversy?",
+      "source": "Coin Bureau",
+      "score": 5
+    },
+    {
+      "link": "https://www.youtube.com/watch?v=NmVVCbizYhI",
+      "date": "2026-12-05",
+      "title": "Why is Bitcoin CRASHING?",
+      "source": "Coin Bureau",
+      "score": 5
+    },
+    {
+      "link": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-05",
+      "title": "Token Terminal to acquire Artemis\u2019 crypto data business",
+      "source": "Cointelegraph",
+      "score": 4
+    },
+    {
+      "link": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+      "date": "2026-12-05",
+      "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+      "source": "Decrypt",
+      "score": 3
+    },
+    {
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
+      "date": "2026-12-05",
+      "title": "Elon Musk says bitcoin\u2019s future is \u2018good,\u2019 sees \u2018no immediate risk\u2019 to crypto from AI",
+      "source": "The Block",
+      "score": 3
+    },
+    {
+      "link": "https://beincrypto.com/willy-woo-sells-80-percent-bitcoin/",
+      "date": "2026-12-05",
+      "title": "Bitcoin Bull Willy Woo Sells 80% of His Holdings Months After Calling the Bottom",
+      "source": "BeInCrypto",
+      "score": 3
+    },
+    {
+      "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+      "date": "2026-12-05",
+      "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+      "source": "CoinDesk",
+      "score": 2
+    },
+    {
+      "link": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
+      "date": "2026-12-05",
+      "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
+      "source": "Decrypt",
+      "score": 2
+    },
+    {
+      "link": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
+      "date": "2026-12-05",
+      "title": "What Is Lattice-Based Cryptography? Inside Post-Quantum Security",
+      "source": "Decrypt",
+      "score": 2
+    },
+    {
+      "link": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
+      "date": "2026-12-05",
+      "title": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
+      "source": "Decrypt",
+      "score": 2
+    },
+    {
+      "link": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
+      "date": "2026-12-05",
+      "title": "Bitcoin Crashes to Two-Year Low: It\u2019s Not Just AI and Quantum Fears",
+      "source": "Decrypt",
+      "score": 2
     }
   ]
 }
