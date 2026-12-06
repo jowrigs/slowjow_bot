@@ -1,55 +1,6 @@
 {
   "sent": [
     {
-      "link": "https://www.youtube.com/watch?v=w-JLU6Bictg",
-      "date": "2026-11-21",
-      "title": "Get Your Crypto Off Exchanges (Top 5 Wallets for 2027)",
-      "source": "Coin Bureau",
-      "score": 6
-    },
-    {
-      "link": "https://decrypt.co/383702/bitcoin-breaks-below-60k-crypto-fear-greed-index-lowest",
-      "date": "2026-11-21",
-      "title": "Bitcoin Breaks Below $60K as Crypto Fear Index Hits Worst Level Since February",
-      "source": "Decrypt",
-      "score": 3
-    },
-    {
-      "link": "https://www.coindesk.com/markets/2026/11/21/bitcoin-nodes-could-be-stalled-by-repeating-one-id-50-000-times-ai-found-the-bug",
-      "date": "2026-11-21",
-      "title": "Bitcoin nodes could be stalled by repeating one ID 50,000 times. AI found the bug",
-      "source": "CoinDesk",
-      "score": 2
-    },
-    {
-      "link": "https://cointelegraph.com/markets/bitcoin-hits-new-20-week-low-anthropic-drops-87-tech-sell-off?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-11-21",
-      "title": "Bitcoin price drops to $60K as Anthropic drops to $87 in tech sell-off",
-      "source": "Cointelegraph",
-      "score": 2
-    },
-    {
-      "link": "https://beincrypto.com/amd-stock-price-crash-key-reasons/",
-      "date": "2026-11-21",
-      "title": "AMD Stock Crashes Another 13% \u2013 What\u2019s Driving This Crisis?",
-      "source": "BeInCrypto",
-      "score": 2
-    },
-    {
-      "link": "https://beincrypto.com/why-ai-tech-stocks-crashing-anthropic-nvidia/",
-      "date": "2026-11-21",
-      "title": "Wall Street Had a Big Week. Why are AI and Tech Stocks Still Crashing?",
-      "source": "BeInCrypto",
-      "score": 2
-    },
-    {
-      "link": "https://beincrypto.com/cyber-attacks-go-vertical-ai-hackers/",
-      "date": "2026-11-21",
-      "title": "Why Are Cyber Attacks Increasing So Fast in 2026?",
-      "source": "BeInCrypto",
-      "score": 2
-    },
-    {
       "link": "https://beincrypto.com/top-3-altcoins-defy-crypto-market-crash/",
       "date": "2026-11-22",
       "title": "3 Altcoins Defy the Market Crash as Bitcoin Hits a Two-Year Low",
@@ -810,6 +761,69 @@
       "date": "2026-12-05",
       "title": "Bitcoin Crashes to Two-Year Low: It\u2019s Not Just AI and Quantum Fears",
       "source": "Decrypt",
+      "score": 2
+    },
+    {
+      "link": "https://www.youtube.com/shorts/4TzBt2zvrds",
+      "date": "2026-12-06",
+      "title": "The CLARITY Act Isn't Dead!",
+      "source": "Coin Bureau",
+      "score": 4
+    },
+    {
+      "link": "https://www.youtube.com/watch?v=uORPhS9Rb7c",
+      "date": "2026-12-06",
+      "title": "Is AI Going To DESTROY The Internet?",
+      "source": "Coin Bureau",
+      "score": 4
+    },
+    {
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+      "date": "2026-12-06",
+      "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+      "source": "The Block",
+      "score": 3
+    },
+    {
+      "link": "https://beincrypto.com/robert-kiyosaki-sells-all-crypto-ai/",
+      "date": "2026-12-06",
+      "title": "Robert Kiyosaki Dumps All Crypto, Ending Years of Bitcoin Bullishness",
+      "source": "BeInCrypto",
+      "score": 3
+    },
+    {
+      "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-06",
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "source": "Cointelegraph",
+      "score": 2
+    },
+    {
+      "link": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-06",
+      "title": "Hyperliquid\u2019s post-quantum technical proposal expected in Q1 2027",
+      "source": "Cointelegraph",
+      "score": 2
+    },
+    {
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
+      "date": "2026-12-06",
+      "title": "AI threat is \u2018equally, if not more worrisome\u2019 than quantum threat, Aptos CEO says",
+      "source": "The Block",
+      "score": 2
+    },
+    {
+      "link": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+      "date": "2026-12-06",
+      "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+      "source": "The Block",
+      "score": 2
+    },
+    {
+      "link": "https://beincrypto.com/zoomex-copy-trading-auto-margin-platform-upgrade/",
+      "date": "2026-12-06",
+      "title": "Zoomex Upgrade Adds Copy Trading Auto Margin And Faster Orders",
+      "source": "BeInCrypto",
       "score": 2
     }
   ]
