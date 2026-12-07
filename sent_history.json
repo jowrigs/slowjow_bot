@@ -1,27 +1,6 @@
 {
   "sent": [
     {
-      "link": "https://beincrypto.com/top-3-altcoins-defy-crypto-market-crash/",
-      "date": "2026-11-22",
-      "title": "3 Altcoins Defy the Market Crash as Bitcoin Hits a Two-Year Low",
-      "source": "BeInCrypto",
-      "score": 5
-    },
-    {
-      "link": "https://decrypt.co/383754/ai-bubble-finally-popping-nvidia-crashes-48-wall-street-alarm",
-      "date": "2026-11-22",
-      "title": "Is the AI Bubble Finally Popping? Nvidia Crashes 48% as Wall Street Experts Sound the Alarm",
-      "source": "Decrypt",
-      "score": 2
-    },
-    {
-      "link": "https://beincrypto.com/copper-price-worst-week-hedge-funds/",
-      "date": "2026-11-22",
-      "title": "Copper Just Had Its Worst Week of 2026",
-      "source": "BeInCrypto",
-      "score": 2
-    },
-    {
       "link": "https://www.youtube.com/watch?v=eNZIXXz7xy8",
       "date": "2026-11-23",
       "title": "Pump.fun KILLED Crypto",
@@ -824,6 +803,76 @@
       "date": "2026-12-06",
       "title": "Zoomex Upgrade Adds Copy Trading Auto Margin And Faster Orders",
       "source": "BeInCrypto",
+      "score": 2
+    },
+    {
+      "link": "https://www.youtube.com/watch?v=0pyJ4TgfH5M",
+      "date": "2026-12-07",
+      "title": "77 Countries Are About To See Your Crypto Transactions!",
+      "source": "Coin Bureau",
+      "score": 6
+    },
+    {
+      "link": "https://www.youtube.com/shorts/NL7cyQ0ddxg",
+      "date": "2026-12-07",
+      "title": "who actually dumped bitcoin",
+      "source": "Coin Bureau",
+      "score": 5
+    },
+    {
+      "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+      "date": "2026-12-07",
+      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+      "source": "Decrypt",
+      "score": 3
+    },
+    {
+      "link": "https://beincrypto.com/harvard-ai-payment-gap-warning-bitcoin-traders/",
+      "date": "2026-12-07",
+      "title": "Harvard Dropped the AI Bomb in November, and Bitcoin Just Paid the Price",
+      "source": "BeInCrypto",
+      "score": 3
+    },
+    {
+      "link": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings",
+      "date": "2026-12-07",
+      "title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
+      "source": "CoinDesk",
+      "score": 2
+    },
+    {
+      "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+      "date": "2026-12-07",
+      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+      "source": "CoinDesk",
+      "score": 2
+    },
+    {
+      "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-07",
+      "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+      "source": "Cointelegraph",
+      "score": 2
+    },
+    {
+      "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-07",
+      "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+      "source": "Cointelegraph",
+      "score": 2
+    },
+    {
+      "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-07",
+      "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler\u2019s Digest",
+      "source": "Cointelegraph",
+      "score": 2
+    },
+    {
+      "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+      "date": "2026-12-07",
+      "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+      "source": "The Block",
       "score": 2
     }
   ]
