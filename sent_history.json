@@ -1,34 +1,6 @@
 {
   "sent": [
     {
-      "link": "https://www.youtube.com/watch?v=eNZIXXz7xy8",
-      "date": "2026-11-23",
-      "title": "Pump.fun KILLED Crypto",
-      "source": "Coin Bureau",
-      "score": 5
-    },
-    {
-      "link": "https://beincrypto.com/superintelligence-inevitable-meta-ai-chief/",
-      "date": "2026-11-23",
-      "title": "A 167-Year-Old Math Problem Just Became Meta's Case That Superintelligence Is Near",
-      "source": "BeInCrypto",
-      "score": 2
-    },
-    {
-      "link": "https://beincrypto.com/nvidia-futures-rip-as-markets-rebound/",
-      "date": "2026-11-23",
-      "title": "Green Week Ahead? Nvidia Futures Rip 6%, Nasdaq and S&P 500 Futures Snap Back 2%",
-      "source": "BeInCrypto",
-      "score": 2
-    },
-    {
-      "link": "https://beincrypto.com/cramer-says-ai-selloff-not-2000/",
-      "date": "2026-11-23",
-      "title": "Jim Cramer Says AI Selloff Is Not 2000 as S&P 500 Enters Correction, Not Crash",
-      "source": "BeInCrypto",
-      "score": 2
-    },
-    {
       "link": "https://www.youtube.com/shorts/ZC6oMrR7zJE",
       "date": "2026-11-24",
       "title": "Who Caused Bitcoin's $17,000 Flash Crash?",
@@ -872,6 +844,90 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
       "date": "2026-12-07",
       "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+      "source": "The Block",
+      "score": 2
+    },
+    {
+      "link": "https://www.youtube.com/shorts/wO982MoUM8U",
+      "date": "2026-12-08",
+      "title": "Is the Trump family's crypto empire collapsing?",
+      "source": "Coin Bureau",
+      "score": 5
+    },
+    {
+      "link": "https://www.youtube.com/shorts/E1JRpwde6mw",
+      "date": "2026-12-08",
+      "title": "Never Keep Seed Phrases in Apple Notes (Silent iOS Exploit)",
+      "source": "Coin Bureau",
+      "score": 5
+    },
+    {
+      "link": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
+      "date": "2026-12-08",
+      "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
+      "source": "Decrypt",
+      "score": 3
+    },
+    {
+      "link": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high",
+      "date": "2026-12-08",
+      "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
+      "source": "Decrypt",
+      "score": 3
+    },
+    {
+      "link": "https://www.coindesk.com/business/2026/12/07/chainalysis-acquires-ai-agent-crypto-payments-startup-gen-labs-in-usd100-million-deal",
+      "date": "2026-12-08",
+      "title": "Chainalysis acquires AI-agent crypto payments startup Gen Labs in $100 million deal",
+      "source": "CoinDesk",
+      "score": 2
+    },
+    {
+      "link": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+      "date": "2026-12-08",
+      "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+      "source": "Decrypt",
+      "score": 2
+    },
+    {
+      "link": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
+      "date": "2026-12-08",
+      "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
+      "source": "Decrypt",
+      "score": 2
+    },
+    {
+      "link": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research",
+      "date": "2026-12-08",
+      "title": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
+      "source": "Decrypt",
+      "score": 2
+    },
+    {
+      "link": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
+      "date": "2026-12-08",
+      "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
+      "source": "Decrypt",
+      "score": 2
+    },
+    {
+      "link": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-08",
+      "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
+      "source": "Cointelegraph",
+      "score": 2
+    },
+    {
+      "link": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
+      "date": "2026-12-08",
+      "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+      "source": "The Block",
+      "score": 2
+    },
+    {
+      "link": "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139",
+      "date": "2026-12-08",
+      "title": "Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments",
       "source": "The Block",
       "score": 2
     }
