@@ -1,83 +1,6 @@
 {
   "sent": [
     {
-      "link": "https://www.youtube.com/shorts/lqP8E2Be45s",
-      "date": "2026-11-26",
-      "title": "Coldcard's Bitcoin Wallet Flaw Went Undetected for Years",
-      "source": "Coin Bureau",
-      "score": 6
-    },
-    {
-      "link": "https://decrypt.co/383941/florida-man-jailed-for-using-ai-to-pose-as-streamer-n3on-in-260k-crypto-scam",
-      "date": "2026-11-26",
-      "title": "Florida Man Jailed for Using AI to Pose as Streamer N3ON in $260K Crypto Scam",
-      "source": "Decrypt",
-      "score": 3
-    },
-    {
-      "link": "https://cointelegraph.com/news/sbi-smfg-solana-global-stablecoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-11-26",
-      "title": "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization",
-      "source": "Cointelegraph",
-      "score": 3
-    },
-    {
-      "link": "https://beincrypto.com/certik-38-hidden-ai-bugs-computing-costs/",
-      "date": "2026-11-26",
-      "title": "CertiK Finds 38 Hidden AI Bugs That Could Cost the Industry Millions",
-      "source": "BeInCrypto",
-      "score": 3
-    },
-    {
-      "link": "https://decrypt.co/383967/bitcoin-sinks-inflation-trump-tariffs-ai-selloff",
-      "date": "2026-11-26",
-      "title": "Bitcoin Falls Further as Inflation, Trump Tariffs and AI Selloff Rattle Markets",
-      "source": "Decrypt",
-      "score": 2
-    },
-    {
-      "link": "https://decrypt.co/383945/morning-minute-ethereum-focuses-on-security-as-ai-threats-rise",
-      "date": "2026-11-26",
-      "title": "Morning Minute: Ethereum Focuses on Security As AI Threats Rise",
-      "source": "Decrypt",
-      "score": 2
-    },
-    {
-      "link": "https://cointelegraph.com/news/ai-labs-likely-sitting-on-cryptography-bombshells-computer-scientist-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-11-26",
-      "title": "AI labs likely sitting on cryptography \u2018bombshells,\u2019 computer scientist says",
-      "source": "Cointelegraph",
-      "score": 2
-    },
-    {
-      "link": "https://cointelegraph.com/news/ethereum-foundation-keccak-256-counter-quantum-ai-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-11-26",
-      "title": "Ethereum Foundation backs Keccak-256 to counter quantum, AI threats",
-      "source": "Cointelegraph",
-      "score": 2
-    },
-    {
-      "link": "https://cointelegraph.com/markets/bitcoin-etfs-near-record-5-billion-monthly-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-11-26",
-      "title": "Bitcoin ETFs near $5B in record monthly outflows amid AI stock rout",
-      "source": "Cointelegraph",
-      "score": 2
-    },
-    {
-      "link": "https://beincrypto.com/oracle-stock-falls-70-ai-debt/",
-      "date": "2026-11-26",
-      "title": "Is Oracle the First AI Casualty as It Sheds 70% of Its Value?",
-      "source": "BeInCrypto",
-      "score": 2
-    },
-    {
-      "link": "https://beincrypto.com/tech-stocks-stall-thanksgiving-nvidia-rebound/",
-      "date": "2026-11-26",
-      "title": "Tech Stocks Stall Into Thanksgiving: Will the AI Rebound Return?",
-      "source": "BeInCrypto",
-      "score": 2
-    },
-    {
       "link": "https://www.youtube.com/watch?v=fA_Hoz40Kmo",
       "date": "2026-11-27",
       "title": "Ethereum\u2019s First Big CRISIS and the ICO Explosion",
@@ -866,6 +789,76 @@
       "date": "2026-12-10",
       "title": "BitGo launches AI-assisted security service for businesses in and beyond crypto",
       "source": "The Block",
+      "score": 2
+    },
+    {
+      "link": "https://www.youtube.com/shorts/jotLcbK3I20",
+      "date": "2026-12-11",
+      "title": "1g REAL GOLD ON APP!!",
+      "source": "Coin Bureau",
+      "score": 5
+    },
+    {
+      "link": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
+      "date": "2026-12-11",
+      "title": "Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto",
+      "source": "CoinDesk",
+      "score": 3
+    },
+    {
+      "link": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-11",
+      "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
+      "source": "Cointelegraph",
+      "score": 3
+    },
+    {
+      "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-11",
+      "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+      "source": "Cointelegraph",
+      "score": 3
+    },
+    {
+      "link": "https://beincrypto.com/anthropic-model-7-deploy-itself-should-you-worry/",
+      "date": "2026-12-11",
+      "title": "Anthropic Can't Promise Its Newest AI Won't Go Rogue. Should You Be Worried?",
+      "source": "BeInCrypto",
+      "score": 3
+    },
+    {
+      "link": "https://beincrypto.com/why-japan-stock-market-fall/",
+      "date": "2026-12-11",
+      "title": "Why Did Japan's Stock Market Fall? The Answer Starts in the US",
+      "source": "BeInCrypto",
+      "score": 3
+    },
+    {
+      "link": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
+      "date": "2026-12-11",
+      "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
+      "source": "CoinDesk",
+      "score": 2
+    },
+    {
+      "link": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
+      "date": "2026-12-11",
+      "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
+      "source": "CoinDesk",
+      "score": 2
+    },
+    {
+      "link": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-11",
+      "title": "Hong Kong\u2019s quantum warning, 7 blockchains already PQAI: Asia Express",
+      "source": "Cointelegraph",
+      "score": 2
+    },
+    {
+      "link": "https://beincrypto.com/bill-gates-weekly-ai-cyberattacks-congress/",
+      "date": "2026-12-11",
+      "title": "Bill Gates Expects a Major AI Cyberattack Almost Every Week in 2027",
+      "source": "BeInCrypto",
       "score": 2
     }
   ]
