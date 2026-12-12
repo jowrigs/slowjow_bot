@@ -1,48 +1,6 @@
 {
   "sent": [
     {
-      "link": "https://www.youtube.com/watch?v=fA_Hoz40Kmo",
-      "date": "2026-11-27",
-      "title": "Ethereum\u2019s First Big CRISIS and the ICO Explosion",
-      "source": "Coin Bureau",
-      "score": 8
-    },
-    {
-      "link": "https://www.youtube.com/shorts/P4r6TT2dAuE",
-      "date": "2026-11-27",
-      "title": "SpaceX Wants AI Data Centers In Space!",
-      "source": "Coin Bureau",
-      "score": 4
-    },
-    {
-      "link": "https://cointelegraph.com/news/ai-driving-flood-of-crypto-bug-reports-now-helping-sort-them?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-11-27",
-      "title": "AI is driving a flood of crypto bug reports. Now it\u2019s helping sort them",
-      "source": "Cointelegraph",
-      "score": 3
-    },
-    {
-      "link": "https://cointelegraph.com/news/bnb-chain-details-new-layer-1-trading-private-finance-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-11-27",
-      "title": "BNB Chain details new layer-1 for trading, private finance and AI",
-      "source": "Cointelegraph",
-      "score": 3
-    },
-    {
-      "link": "https://www.theblock.co/news/ecosystems/2026-11-26-the-time-to-prepare-for-a-cryptographic-breakthrough-is-before-it-happens-zcash-team-urges-faster-deprecation-of-legacy-shielded-pool-447000",
-      "date": "2026-11-27",
-      "title": "\u2018The time to prepare for a cryptographic breakthrough is before it happens\u2019: Zcash team urges faster deprecation of legacy shielded pool",
-      "source": "The Block",
-      "score": 2
-    },
-    {
-      "link": "https://beincrypto.com/michael-burry-ai-debt-mispriced-report/",
-      "date": "2026-11-27",
-      "title": "Michael Burry Flags Report Warning AI Debt Is Mispriced Like 2007 Subprime",
-      "source": "BeInCrypto",
-      "score": 2
-    },
-    {
       "link": "https://www.youtube.com/shorts/x9RFSmI74mU",
       "date": "2026-11-28",
       "title": "Is AI Making Crypto Less Safe?",
@@ -858,6 +816,69 @@
       "link": "https://beincrypto.com/bill-gates-weekly-ai-cyberattacks-congress/",
       "date": "2026-12-11",
       "title": "Bill Gates Expects a Major AI Cyberattack Almost Every Week in 2027",
+      "source": "BeInCrypto",
+      "score": 2
+    },
+    {
+      "link": "https://www.youtube.com/shorts/uzCKfJOjRZU",
+      "date": "2026-12-12",
+      "title": "Can AI Break Bitcoin's Math?",
+      "source": "Coin Bureau",
+      "score": 5
+    },
+    {
+      "link": "https://beincrypto.com/armstrong-ai-crypto-coinbase-bots-dollars/",
+      "date": "2026-12-12",
+      "title": "Will AI Agents Ever Pay in Crypto? Brian Armstrong's Case vs. Coinbase's Data",
+      "source": "BeInCrypto",
+      "score": 4
+    },
+    {
+      "link": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
+      "date": "2026-12-12",
+      "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
+      "source": "CoinDesk",
+      "score": 3
+    },
+    {
+      "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+      "date": "2026-12-12",
+      "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+      "source": "Decrypt",
+      "score": 3
+    },
+    {
+      "link": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
+      "date": "2026-12-12",
+      "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
+      "source": "CoinDesk",
+      "score": 2
+    },
+    {
+      "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-12",
+      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "source": "Cointelegraph",
+      "score": 2
+    },
+    {
+      "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-12",
+      "title": "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report",
+      "source": "Cointelegraph",
+      "score": 2
+    },
+    {
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
+      "date": "2026-12-12",
+      "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
+      "source": "The Block",
+      "score": 2
+    },
+    {
+      "link": "https://beincrypto.com/tom-lee-tech-stocks-2027-ai-spend/",
+      "date": "2026-12-12",
+      "title": "Is Tom Lee Right About Tech Stocks in 2027? Two January Dates Will Test Him",
       "source": "BeInCrypto",
       "score": 2
     }
