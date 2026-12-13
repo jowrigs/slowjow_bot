@@ -1,41 +1,6 @@
 {
   "sent": [
     {
-      "link": "https://www.youtube.com/shorts/x9RFSmI74mU",
-      "date": "2026-11-28",
-      "title": "Is AI Making Crypto Less Safe?",
-      "source": "Coin Bureau",
-      "score": 4
-    },
-    {
-      "link": "https://decrypt.co/384218/could-ai-break-bitcoin-not-yet-research-firm-k33-says",
-      "date": "2026-11-28",
-      "title": "Could AI Break Bitcoin? Not Yet, Research Firm K33 Says",
-      "source": "Decrypt",
-      "score": 3
-    },
-    {
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571",
-      "date": "2026-11-28",
-      "title": "Bitcoin recovery needs USDT supply growth: CryptoQuant, K33 weighs AI threat to Bitcoin, and more",
-      "source": "The Block",
-      "score": 3
-    },
-    {
-      "link": "https://www.theblock.co/news/ecosystems/2026-11-27-ai-math-breakthroughs-revive-bitcoin-security-fears-but-practical-threat-remains-unproven-k33-447549",
-      "date": "2026-11-28",
-      "title": "AI math breakthroughs revive Bitcoin security fears, but practical threat remains unproven: K33",
-      "source": "The Block",
-      "score": 3
-    },
-    {
-      "link": "https://beincrypto.com/poland-palantir-300-million-ai-defense-deal/",
-      "date": "2026-11-28",
-      "title": "Palantir Stock Surges After Poland Signs a $300M AI Defense Deal",
-      "source": "BeInCrypto",
-      "score": 2
-    },
-    {
       "link": "https://www.youtube.com/watch?v=IRGIZ397lRY",
       "date": "2026-11-29",
       "title": "How North Korea STEALS Billions In Crypto.",
@@ -881,6 +846,41 @@
       "title": "Is Tom Lee Right About Tech Stocks in 2027? Two January Dates Will Test Him",
       "source": "BeInCrypto",
       "score": 2
+    },
+    {
+      "link": "https://www.youtube.com/watch?v=I_olsRRtnMU",
+      "date": "2026-12-13",
+      "title": "Crypto's Last Big Chance Is Slipping Away",
+      "source": "Coin Bureau",
+      "score": 7
+    },
+    {
+      "link": "https://www.youtube.com/shorts/Teo6cHoe7Vk",
+      "date": "2026-12-13",
+      "title": "What Kept Ethereum Alive?",
+      "source": "Coin Bureau",
+      "score": 6
+    },
+    {
+      "link": "https://www.youtube.com/watch?v=8rPor4GfcOg",
+      "date": "2026-12-13",
+      "title": "States Are Coming for Kalshi and Polymarket",
+      "source": "Coin Bureau",
+      "score": 4
+    },
+    {
+      "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-13",
+      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+      "source": "Cointelegraph",
+      "score": 3
+    },
+    {
+      "link": "https://beincrypto.com/cz-ai-agent-kaspa-ledger-flaw/",
+      "date": "2026-12-13",
+      "title": "Why Is CZ Praising an AI Agent That Moved $37.6 Million in Kaspa (KAS)?",
+      "source": "BeInCrypto",
+      "score": 3
     }
   ]
 }
