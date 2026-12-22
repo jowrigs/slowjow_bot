@@ -1,76 +1,6 @@
 {
   "sent": [
     {
-      "link": "https://www.youtube.com/watch?v=0pyJ4TgfH5M",
-      "date": "2026-12-07",
-      "title": "77 Countries Are About To See Your Crypto Transactions!",
-      "source": "Coin Bureau",
-      "score": 6
-    },
-    {
-      "link": "https://www.youtube.com/shorts/NL7cyQ0ddxg",
-      "date": "2026-12-07",
-      "title": "who actually dumped bitcoin",
-      "source": "Coin Bureau",
-      "score": 5
-    },
-    {
-      "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-      "date": "2026-12-07",
-      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-      "source": "Decrypt",
-      "score": 3
-    },
-    {
-      "link": "https://beincrypto.com/harvard-ai-payment-gap-warning-bitcoin-traders/",
-      "date": "2026-12-07",
-      "title": "Harvard Dropped the AI Bomb in November, and Bitcoin Just Paid the Price",
-      "source": "BeInCrypto",
-      "score": 3
-    },
-    {
-      "link": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings",
-      "date": "2026-12-07",
-      "title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
-      "source": "CoinDesk",
-      "score": 2
-    },
-    {
-      "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
-      "date": "2026-12-07",
-      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
-      "source": "CoinDesk",
-      "score": 2
-    },
-    {
-      "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-07",
-      "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
-      "source": "Cointelegraph",
-      "score": 2
-    },
-    {
-      "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-07",
-      "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
-      "source": "Cointelegraph",
-      "score": 2
-    },
-    {
-      "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-07",
-      "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler\u2019s Digest",
-      "source": "Cointelegraph",
-      "score": 2
-    },
-    {
-      "link": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
-      "date": "2026-12-07",
-      "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
-      "source": "The Block",
-      "score": 2
-    },
-    {
       "link": "https://www.youtube.com/shorts/wO982MoUM8U",
       "date": "2026-12-08",
       "title": "Is the Trump family's crypto empire collapsing?",
@@ -767,6 +697,48 @@
       "link": "https://beincrypto.com/robert-kiyosaki-cryptic-x-post-decoded-crypto-exit/",
       "date": "2026-12-21",
       "title": "We Decoded Robert Kiyosaki\u2019s Cryptic Post After His Crypto Exit",
+      "source": "BeInCrypto",
+      "score": 2
+    },
+    {
+      "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+      "date": "2026-12-22",
+      "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+      "source": "Decrypt",
+      "score": 5
+    },
+    {
+      "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+      "date": "2026-12-22",
+      "title": "Top 10 Best-Performing Crypto Assets of 2026",
+      "source": "Decrypt",
+      "score": 4
+    },
+    {
+      "link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-22",
+      "title": "AI models cast doubt on agentic payments gaining traction in 2027",
+      "source": "Cointelegraph",
+      "score": 3
+    },
+    {
+      "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-22",
+      "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+      "source": "Cointelegraph",
+      "score": 2
+    },
+    {
+      "link": "https://beincrypto.com/ecb-ai-cyberattacks-european-banks/",
+      "date": "2026-12-22",
+      "title": "Europe Urges Residents to Keep Cash as Bank Cyber Incidents Double",
+      "source": "BeInCrypto",
+      "score": 2
+    },
+    {
+      "link": "https://beincrypto.com/bangladesh-banks-ai-cyberattack-customer-funds/",
+      "date": "2026-12-22",
+      "title": "AI Cyberattacks Reportedly Stole Millions in Customer Funds from Bangladesh Banks",
       "source": "BeInCrypto",
       "score": 2
     }
